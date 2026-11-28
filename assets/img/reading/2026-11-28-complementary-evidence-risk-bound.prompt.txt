@@ -1,0 +1,39 @@
+Use case: scientific-educational. Create a polished square four-panel mathematical comic, in a clear 2-by-2 grid, for an English research reading note. Warm ivory background, dark navy outlines, readable large English text, a friendly recurring scientist, teal for left-tail evidence and coral for right-tail evidence. Use clean numerical cards and symbolic arrows, no scale-based geometry or plots. Keep exactly four panels. No watermarks, extra labels, bylines or credits.
+
+Overall title: "Two reports, one distribution"
+Small line under title: "Scenarios: -1, 0, +1     Loss: x²"
+
+Panel 1 upper left heading: "1. Left-tail evidence"
+Show scientist with teal evidence card. Exact text: "p₋ ≤ 1/5"
+Show a clear separate adverse-distribution card with labeled columns or rows:
+"x: -1, 0, +1"
+"p: 0, 0, 1"
+Exact text below: "Worst risk alone: 1"
+Speech bubble: "The right tail is still free."
+
+Panel 2 upper right heading: "2. Right-tail evidence"
+Show scientist with coral evidence card. Exact text: "p₊ ≤ 1/5"
+Separate adverse-distribution card:
+"x: -1, 0, +1"
+"p: 1, 0, 0"
+Exact text: "Worst risk alone: 1"
+Speech bubble: "The left tail is still free."
+
+Panel 3 lower left heading: "3. Split the loss"
+Show two separate large formula cards:
+"L(x) = (x² - x)/2"
+"R(x) = (x² + x)/2"
+Then an exact equation: "L(x) + R(x) = x²"
+Teal caption under L: "Left indicator: E[L] ≤ 1/5"
+Coral caption under R: "Right indicator: E[R] ≤ 1/5"
+Use conventional mathematical brackets and ≤ signs. Both expectation bounds concern a distribution satisfying the corresponding evidence. The functions equal left/right indicator functions only on the three declared scenarios. No diagram should suggest they are probabilities themselves.
+
+Panel 4 lower right heading: "4. Match the certificate"
+Show both evidence cards joining above one common feasible distribution card:
+"x: -1, 0, +1"
+"p: 1/5, 3/5, 1/5"
+Large central math: "E[x²] = 1/5 + 1/5 = 2/5"
+Scientist speech bubble: "Bound and witness agree!"
+Bottom caption: "Exact fused worst risk: 2/5"
+
+All fractions, probabilities, signs, matrix column ordering and identities must be accurate and clearly legible. Do not swap left and right. Risks are expected losses, not sample averages, accuracy or confidence levels. Panel4 probabilities sum to one. Use visual hierarchy so the numerical cards remain readable when the comic is displayed at730pixels wide. No other equations, experimental claims, source titles or labels.
