@@ -1,0 +1,42 @@
+Use case: scientific-educational. Create a polished square four-panel mathematical comic in a clean 2-by-2 grid, for an English research reading note. Warm ivory background, dark navy outlines, a recurring friendly scientist, teal for the first noisier oracle call and coral for the second quieter call. Use readable large numerical cards and equations. Exactly four numbered panels. No plots or proportional bars, no watermarks, bylines, extra text or credits.
+
+Overall heading: "Let the noise shape the steps"
+Small subtitle: "Two predetermined proximal steps; no smooth term"
+
+Panel1 upperleft, heading "1. Know the noise"
+Scientist holds two clearly labeled cards:
+"First variance: 4"
+"Last variance: 1"
+Exact mathematical constraint card:
+"D = 1"
+"γ₀ + γ₁ = 1"
+Smallcaption: "Total step budget: 1"
+
+Panel2 upperright, heading "2. Try equal steps"
+Exact schedule: "(γ₀, γ₁) = (1/2, 1/2)"
+Separate contributioncards or lines:
+"Initial: 1/4"
+"First noise: 1/4"
+"Last noise: 1/8"
+Large exact equation: "C = 1/4 + 1/4 + 1/8 = 5/8"
+Caption: "Exact worst-case gap"
+
+Panel3 lowerleft, heading "3. Complete the square"
+Exacttext: "a = γ₀"
+Two large central equationlines with conventional mathematical fractions:
+"C(a) = 1/4 + a² + (1-a)/4"
+"C(a) = (a-1/8)² + 31/64"
+Scientist speechbubble: "Choose a = 1/8."
+Do not confuse squared terms with denominators.
+
+Panel4 lowerright, heading "4. Save the larger step"
+Exact schedule: "(γ₀, γ₁) = (1/8, 7/8)"
+Separate contributioncards or lines:
+"Initial: 1/4"
+"First noise: 1/64"
+"Last noise: 7/32"
+Large exact equation: "C = 1/4 + 1/64 + 7/32 = 31/64"
+Speechbubble: "The quieter call gets more."
+Caption: "Best worst-case gap at budget 1"
+
+Rendergamma0andgamma1using conventional 0 and1 subscripts. Allfractions andsigns must beexact andlegible. Thevariancebounds are4and1 (standarddeviations wouldbe2and1). Costsareworst-case expectedobjectivegaps, not accuracy, actualresults from a training experiment, or a direct comparison ononefixedobjective. Noothermathematicalclaims. Keep equationcardswide enough and textlegiblewhenimageat730pixelswide. Thefourpanels explaina genuineincreasingschedule underunequalnoise; do notdrawstepsinreversedorder.
