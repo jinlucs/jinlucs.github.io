@@ -1,0 +1,17 @@
+Use case: scientific-educational
+Asset type: four-panel mathematics comic for an English research reading note.
+Create a polished square 2x2 comic with four clearly numbered panels, generous margins, crisp dark ink, warm cream background and teal/orange accents. Two friendly fictional researchers use cards and a shuffle machine to explain a small privacy experiment. Keep all math labels large, legible, exact, and English only. This must feel like a comic with short speech balloons and physical cards, while the equations are precisely typeset. Do not add a byline, credit, watermark, or extra claims.
+
+Panel 1, heading exactly "1. RANDOMIZE THREE BITS". Show three input cards entering independent randomized-response gates and then a shuffle machine which hides the card identities. Speech balloon: "Tell the truth with probability 3/4." Separate small label: "Flip with probability 1/4." Caption: "Neighbors differ in one input bit." The gate probabilities apply independently to each bit. Do not imply the displayed input bits are the reported bits.
+
+Panel 2, heading exactly "2. COUNT THE ONES". Show a researcher holding a four-column probability table, with column header "K" and values "0  1  2  3". Two row labels and entries, exactly:
+"000:  (27, 27, 9, 1)/64"
+"001:  (9, 33, 19, 3)/64"
+Speech balloon: "K counts the shuffled reports equal to one."
+Make it obvious the two rows name input datasets, not output reports; add small label "Input datasets". Values must remain aligned and unclipped.
+
+Panel 3, heading exactly "3. SET ε = ln 2". Highlight the event "K = 0". Large central equation exactly "27/64 − 2 × 9/64 = 9/64". Short labels exactly "Reverse direction: 1/32" and "Middle pair: 3/64". Speech balloon: "The largest excess is δ = 9/64." These other values are hockey-stick divergences at epsilon ln2, not event probabilities. No success/failure probability cartoon.
+
+Panel 4, heading exactly "4. COMPARE GUARANTEES". Researchers compare two clearly labeled cards, "Unshuffled: δ = 1/4" and "Shuffled: δ = 9/64", under a shared label "At ε = ln 2". End speech balloon exactly "Pure DP still needs ε = ln 3." Small caption exactly "Pure DP means δ = 0." Both mechanisms have minimum pure epsilon ln3. Do not imply shuffling improves the pure-DP endpoint or that it is identical to subsampling.
+
+Render all four panels in reading order left-to-right, top-to-bottom. Use plain and readable epsilon and delta symbols and exact fractions, no decimal rounding. All mathematical text above is intentional; preserve it exactly. No Chinese text anywhere.
