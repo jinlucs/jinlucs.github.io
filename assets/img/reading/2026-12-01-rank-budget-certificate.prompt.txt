@@ -1,0 +1,42 @@
+Use case: scientific-educational
+Asset type: English four-panel mathematical comic for a research reading note.
+Create a polished square 2x2 comic, four clearly numbered panels in left-to-right then top-to-bottom order. Use two friendly fictional researchers, a chalkboard and small geometric diagrams of a direction rotating in a plane. Warm cream background, crisp dark ink, teal and orange accents, generous margins, clear large math typography. Every label must be English. All fractions, inequalities, signs, rank labels and logarithm arguments must be exact. Do not add any credit, byline, watermark or extra scientific claim.
+
+Panel 1 heading exactly "1. ONE UPDATE DIRECTION". A researcher sets up a two-dimensional metric. Show the exact equations on a legible board:
+"J(W) = tr(CW) − ln det(I + W) + h(W)"
+"C = diag(2/3, 5/6)"
+"h(W) = (1/2)(tr W − 1/2)²"
+"W* = diag(1/2, 0)"
+Short speech balloon exactly "Keep W positive semidefinite, with rank at most one."
+Show W* as one horizontal direction with mass1/2, not two occupied directions. The rank restriction concerns W, not I+W.
+
+Panel 2 heading exactly "2. ROTATE, KEEP THE RANK". Show that one direction rotated through angle theta in a plane, with v_theta=(cos theta,sin theta). Equations exactly:
+"Wθ = (1/2) vθ vθᵀ"
+"J(Wθ) − J(W*) = (1/12) sin²θ ≥ 0"
+"Rank-one gap certificate: Δ₁ = 0"
+Speech balloon exactly "Rotation cannot improve this optimum."
+No suggestion that checking only rotations proves radial optimality; the article supplies the full proof.
+
+Panel 3 heading exactly "3. A LOOSE CURVATURE TEST". Show the researchers comparing a large curvature gauge with a flat penalty along the rotation. Exact mathematical labels:
+"L = 2,  s = 1/2"
+"Spectral gap = 1/6"
+"1/6 < Ls = 1"
+Speech balloon exactly "This sufficient test is inconclusive."
+Small caption exactly "The trace penalty is constant along this rotation."
+This is the global Frobenius Lipschitz curvature bound for h. Do not say the solution fails or that the certificate fails; the rank-one certificate is zero.
+
+Panel 4 heading exactly "4. ALLOW A SECOND DIRECTION". Show a second, vertical direction added while retaining the first horizontal one. Equations exactly:
+"W+ = diag(1/2, 1/8)"
+"rank(W+) = 2"
+"J(W+) − J(W*) = 43/384 − ln(9/8) < 0"
+Speech balloon exactly "A larger rank budget can do better."
+Do not claim W+ is the best rank-two solution. This is a feasible improving competitor. Use natural logarithms throughout.
+
+Maintain readable spacing in all four panels. No unrelated decoration, Chinese text, process report or experimental claim.
+
+
+Final edit instructions:
+Make exactly two typography clarifications in panel2 of this existing four-panel mathematical comic. Preserve all four panels, the researchers, colors, layout, equations, signs, fractions and labels everywhere else exactly.
+1. In panel2's first equation, make the vector explicitly a column: vθ = (cos θ, sin θ)ᵀ. Add only the superscript transpose T after the closing parenthesis.
+2. In panel2's orange-bordered certificate box, replace the text "Rank-one gap certificate: Δ₁ = 0" with "At W*: Δ₁(W*) = 0". This binds the zero gap to the optimum W*, not the rotated Wθ. Use the same style of W* as elsewhere.
+Do not change any other text or graphic. All labels must remain English and mathematically legible. Do not add credits or process narration.
