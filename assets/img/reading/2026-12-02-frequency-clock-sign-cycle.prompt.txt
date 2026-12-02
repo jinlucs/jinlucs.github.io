@@ -1,0 +1,13 @@
+Use case: scientific-educational
+Asset type: English four-panel mathematics comic for a research reading note.
+Create a polished square 2x2 comic with four clearly numbered panels, left-to-right then top-to-bottom. Two friendly fictional researchers compare a continuous flow clock with discrete sign steps on chalkboards. Warm cream background, crisp dark ink, teal/orange accents, large readable math, generous margins. Every label must be English. Preserve exact fractions, signs, logarithm arguments and arrows. Do not add a credit, byline, watermark, or extra scientific claim.
+
+Panel1 heading exactly "1. TWO CONTEXTS, SAME TARGET". Show two context cards A and B with weights "πA = 3/4" and "πB = 1/4". On a board write exactly "q = 3/4", "p_j = σ(β_j)", "βA(0) = βB(0) = 0". A speech balloon says exactly "One scalar logit per context." A caption says exactly "Binary cross-entropy. Population gradients." The other binary logit is fixed at zero; this is a deterministic scalar parameterization, not a minibatch model.
+
+Panel2 heading exactly "2. THE FLOW HAS TWO CLOCKS". Two clocks A and B illustrate different arrival times. Board text exactly "β̇_j = π_j(3/4 − p_j)" and "Threshold: p = 2/3". Display the exact times "TA = 80 ln 2 / 9" and "TB = 80 ln 2 / 3", with large "TB = 3 TA" below. Caption exactly "Continuous flow time". Speech balloon exactly "The rarer context arrives three times later." Do not label these times as numbers of gradient-descent steps or as wall-clock runtime.
+
+Panel3 heading exactly "3. TAKE ONE SIGN STEP". Show both A and B reaching the same marker p=2/3. Display "η = ln 2" and "β_j⁺ = β_j − η sign(p_j − 3/4)". Then show "βA(1) = βB(1) = ln 2" and "pA(1) = pB(1) = 2/3". Speech balloon exactly "The positive frequency factor cancels inside the sign." Caption exactly "Discrete sign steps". No numerical comparison of flow time and discrete iteration count.
+
+Panel4 heading exactly "4. ARRIVAL LEAVES A CYCLE". Draw a clear two-way cycle between two prediction cards. Top math exactly "ln 2 < β* = ln 3 < ln 4". Cards exactly "β = ln 2, p = 2/3" and "β = ln 4, p = 4/5", connected by opposite arrows. Label exactly "Fixed η = ln 2". Speech balloon exactly "Both phases have positive excess loss." These are the actual alternating iterates after the first step. Do not claim convergence to q=3/4 or random/uniform residuals.
+
+Keep all equations and text legible and unclipped in their respective panels. The clocks are mathematical flow clocks and the discrete arrows are steps, so preserve that distinction. No Chinese or process narration anywhere.
