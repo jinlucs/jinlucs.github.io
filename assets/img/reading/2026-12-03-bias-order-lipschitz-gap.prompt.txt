@@ -1,0 +1,22 @@
+Use case: scientific-educational
+Asset type: English four-panel math comic for a research reading note.
+Create a polished square 2x2 comic with four numbered panels read left-to-right then top-to-bottom. Two friendly fictional researchers use chalkboards, ReLU gates, and bias cards to compare exact slopes and upper bounds. Warm cream background, crisp dark ink, teal/orange accents. Large precise math typography, generous margins, no clipped labels. Every word English. Preserve all fractions, signs, vector transposes and square roots exactly. Do not add a credit, watermark, byline or process narration.
+
+Panel1 heading exactly "1. SAME WEIGHTS". Show a single-input, three-hidden-ReLU, scalar-output network. Board equations exactly:
+"f_b(x) = vᵀ ReLU(ux + b)"
+"u = (1, 1, 1)ᵀ"
+"v = (1, −2, 2)ᵀ"
+Two bias cards exactly "b_f = (0, −1, −2)ᵀ" and "b_g = (0, −2, −1)ᵀ". Speech balloon exactly "Only the hidden biases change."
+
+Panel2 heading exactly "2. READ THE EXACT SLOPES". A legible four-column table shows the open input regions in this order: "x < 0", "0 < x < 1", "1 < x < 2", "x > 2". Two rows exactly "f′(x):  0, 1, −1, 1" and "g′(x):  0, 1, 3, 1". Large result badges exactly "L_f = 1" and "L_g = 3". Caption exactly "Exact global Lipschitz constants". Keep the row values aligned with the four regions. Kinks at0,1,2 do not add larger slopes.
+
+Panel3 heading exactly "3. RELAX THE GATE PATTERNS". Draw three binary activation switches showing exactly "d = (1, 0, 1)ᵀ". Equation exactly "vᵀd = 3". Two labels exactly "For f: impossible" and "For g: 1 < x < 2". Caption exactly "Independent-mask upper bound: 3". Speech balloon exactly "This pattern is feasible for only one network."
+
+Panel4 heading exactly "4. SOLVE THE SCALAR BOUND". Researchers solve an analytic certificate on a board, with these exact equations:
+"J(a) = (a/4)(9 + 1/(a − 3)),  a > 3"
+"a* = 3 + 1/√3"
+"L_layer = (3√3 + 1)/2 ≈ 3.098"
+Caption exactly "Same optimized upper bound for f and g." Speech balloon exactly "An exact certificate optimum can still exceed the true constant."
+J is a squared Lipschitz certificate, while L_layer is its square root. Do not label3.098 as an exact function Lipschitz constant. This is an analytic one-hidden-layer scalar SDP subproblem, not an experimental runtime claim.
+
+All four panels must remain mathematically readable. Avoid decorative plots with incorrect slopes; the precise table carries the slope information. No Chinese text, unsupported benchmark claim, or extra method name.
