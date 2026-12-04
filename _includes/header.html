@@ -39,6 +39,9 @@
 
           {% if include.type == "post" %}
             <span class="post-meta">Posted on {{ page.date | date: date_format }}</span>
+            {% if page.categories contains 'paper-analysis' %}
+              <span class="post-meta post-author">{{ page.author | default: 'Research reading notes' | escape }}</span>
+            {% endif %}
             {% if page.last-updated %}
               <span class="post-meta">
                 <span class="d-none d-md-inline middot">&middot;</span>
@@ -73,6 +76,9 @@
 
           {% if include.type == "post" %}
             <span class="post-meta">Posted on {{ page.date | date: date_format }}</span>
+            {% if page.categories contains 'paper-analysis' %}
+              <span class="post-meta post-author">{{ page.author | default: 'Research reading notes' | escape }}</span>
+            {% endif %}
             {% if page.last-updated %}
               <span class="post-meta">
                 <span class="d-none d-md-inline middot">&middot;</span>
