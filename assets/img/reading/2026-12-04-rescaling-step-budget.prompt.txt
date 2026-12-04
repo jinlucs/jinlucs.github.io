@@ -1,0 +1,16 @@
+Use case: scientific-educational
+Asset type: four-panel mathematical comic for an English research reading note.
+Create one square high-resolution 2-by-2 comic, exactly four equal panels, read left-to-right then top-to-bottom. Crisp editorial science illustration, warm ivory background, dark navy mathematical lettering, restrained teal for model A and orange for model B, friendly tiny neuron characters beside clear calculation cards. Prioritize large, exact, readable mathematical labels. All text English. No byline, watermark, tool names or production credits. No extra panels or invented numbers. Use typeset fractions, subscripts and overdots clearly.
+The subject is a bias-free scalar ReLU network with a linear output, one training sample x=1, target0. Let f(x)=v ReLU(ux), q=uv, L=q²/2. Both initializations have u>0. Model A weights (u,v)=(1,1); model B weights (u,v)=(2,1/2). Their functions are identical initially. Distinguish continuous gradient flow from one simultaneous discrete step.
+Panel 1 heading exactly: "1. SAME FUNCTION"
+Show two tiny input-to-hidden-to-output networks with edge weights1,1 for A and2,1/2 for B, labeled "A" and "B". Text cards exactly: "f(x) = v ReLU(ux)"; "x = 1, target = 0"; "q = uv = 1"; "L = q²/2 = 1/2". End speech: "Identical predictions."
+Panel 2 heading exactly: "2. FASTER FLOW"
+Two differently paced neuron characters at the same starting flag. Main label: "At the shared start". Calculation cards exactly: "A: dq/dt = −2" and "B: dq/dt = −17/4". Caption exactly: "B reduces amplitude faster." The comparison is of initial continuous-time derivatives, not of a finite step.
+Panel 3 heading exactly: "3. SAME UNIT STEP"
+Main label: "Simultaneous gradient descent, η = 1". Two calculation cards: "A: (u₊, v₊) = (0, 0)" and "L₊ = 0"; "B: (u₊, v₊) = (3/2, −3/2)" and "q₊ = −9/4" and "L₊ = 81/32 > 1/2". B character overshoots a small target. Caption exactly: "Faster flow can still overshoot."
+Panel 4 heading exactly: "4. COMPENSATE AT B"
+Show separate learning-rate knobs on input and output edges. Labels exactly: "Input step: 4" and "Output step: 1/4". Exact calculations: "u₊ = 2 − 4(1/2) = 0" and "v₊ = 1/2 − (1/4)2 = 0". Result card exactly: "L₊ = 0". Caption exactly: "Scale the steps with the coordinates."
+Constraints: models A/B retain consistent colors. A negative output weight is valid; the hidden input weight in panel3 B is positive3/2. Panel4 uses rates4 and1/4 at RESCALED B, not the inverse rates. Typeset all minus signs and fractions accurately. Keep enough whitespace to read every label at website display size. All equations are exact.
+
+Final edit instruction:
+Edit this exact four-panel mathematical comic. Change ONLY the bottom caption in panel 3 (lower left). Replace 'Faster flow can still overshoot.' with exactly 'A faster flow can need a smaller step.' Keep the whole sentence clearly readable, using two centered lines inside the existing bubble if needed. Preserve all four panels, all headings, characters, layout, colors, line art, equations, minus signs, fractions, mathematical labels and every other caption exactly unchanged. Do not add any text, credit, watermark or extra panel. Panel3 remains explicitly simultaneous gradient descent eta=1; it is the discrete step that overshoots, never continuous gradient flow.
