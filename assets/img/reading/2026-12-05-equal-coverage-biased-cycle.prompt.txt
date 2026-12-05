@@ -1,0 +1,24 @@
+Use case: scientific-educational
+Asset type: four-panel math comic for an English research reading note.
+Create one square high-resolution 2-by-2 comic with exactly four panels, read left-to-right and top-to-bottom. Friendly tiny client robots A (teal) and B (orange), model blocks x and y, crisp mathematical cards, warm ivory background, navy type. Every mathematical fraction, coefficient and label must be large, readable and exact. Use genuine typeset fractions, subscripts and norm bars. All labels English only. No bylines, tool names, watermarks or credits. The topic is an ORIGINAL two-client two-block quadratic example inspired by rotating federated training, not an empirical benchmark.
+Panel1 heading exactly: "1. TWO CLIENT OBJECTIVES"
+Show client A pulling toward coordinate center0 and client B toward center2. Text cards exactly:
+"w = (x, y)"
+"F_A(w) = (1/2) ‖w‖²"
+"F_B(w) = ‖w − (2, 2)‖²"
+"F = (F_A + F_B)/2"
+"Optimum: w* = (4/3, 4/3)"
+Client A has curvature1; B has curvature2. The global optimum is NOT(1,1).
+Panel2 heading exactly: "2. EQUAL EXPOSURE"
+Show a simple schedule table with columns "Phase", "x trainer", "y trainer", rows "0 | A | B" and "1 | B | A". Caption exactly "Every client–block pair: once per cycle."
+Above or beside two update cards write "Local step η = 1/2" and "Server: half baseline + half trained value".
+Update cards exactly: "A block: z → 3z/4" and "B block: z → z/2 + 1". These are the SERVER coordinate maps, including its half weighting, not raw local updates.
+Panel3 heading exactly: "3. A STABLE CYCLE"
+Draw two large coordinate cards with a clear forward arrow marked "Phase 0" from "(8/5, 6/5)" to "(6/5, 8/5)", and a return arrow marked "Phase 1" from second to first. This must be a two-way cycle, not two arrows pointing the same way. Both points are checkpoints of a persistent cycle, not random samples. Add exact result card "At either point: F − F* = 1/15".
+Panel4 heading exactly: "4. THE AVERAGE IS BIASED"
+Show the two checkpoint cards merging into their arithmetic mean, positioned beside a distinct optimum target. Equations exactly:
+"w̄ = (7/5, 7/5)"
+"w* = (4/3, 4/3)"
+"F(w̄) − F* = 1/150 > 0"
+Final caption exactly: "Counts alone miss update order."
+Constraints: equal client weights throughout. All norm bars are Euclidean. Maintain clientAteal and clientBorange. Do not label cycle points as minimizers. The average point remains biased; never imply averaging recoversw*. No extra invented numbers. Space equations generously and keep labels readable at website size.
