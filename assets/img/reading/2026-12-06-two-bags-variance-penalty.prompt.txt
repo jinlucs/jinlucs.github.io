@@ -1,0 +1,37 @@
+Use case: scientific-educational
+Asset type: exactly four-panel English mathematical comic for a research reading note.
+Create one square high-resolution 2-by-2 comic, read left-to-right then top-to-bottom, exactly four equal panels. Friendly expressive calibration-bag characters, warm ivory background, crisp navy mathematical lettering, teal and amber class colors, generous whitespace. Keep every formula, fraction and minus sign exact and readable. No tool names, bylines, credits, watermark or extra panels. All public text English only. This is a two-class fixed-count calibration example. Bag membership means are population expectations, not necessarily realized observations. Thirteen is the VARIANCE ratio, never the standard-deviation ratio.
+Panel1 heading exactly: "1. MIXED BAGS"
+Two friendly bags A and B with schematic pie charts. A pie60%class1/40%class2. B pie40%class1/60%class2. Text cards exactly:
+"A: 60% class 1, 40% class 2"
+"B: 40% class 1, 60% class 2"
+"n = 1300 per bag"
+"Class-1 coverage: a = 0.90"
+"Class-2 inclusion: b = 0.10"
+Small caption: "Class counts are known; individual labels are hidden."
+Panel2 heading exactly: "2. UNMIX THE MEANS"
+Show A and B observing inclusion of candidate label1. Exact math cards:
+"E[R_A] = 0.58"
+"E[R_B] = 0.42"
+"â = 3R_A − 2R_B"
+"E[â] = 3(0.58) − 2(0.42) = 0.90"
+Caption exactly: "A subtraction recovers class coverage."
+Use proper hat on a and expectation symbol E; no claims that every sample equals its mean.
+Panel3 heading exactly: "3. THIRTEEN TIMES THE VARIANCE"
+A noisy signed-weight balance compares to a calm labeled average. Equations exactly:
+"Var(â) = 13 × Var(labeled estimate)"
+"n_eff = 1300/13 = 100"
+"SD(â) = 0.03"
+"Labeled SD ≈ 0.00832"
+Caption exactly: "Same 1300 class-1 instances, less information."
+The1300class1instances are the TOTAL acrossbothbags; bothbags togethercontain2600instances. Do not depict13timesSD.
+Panel4 heading exactly: "4. BIAS SURVIVES MORE DATA"
+Show class2environment changing between bags, whileclass1coverageunchanged. Exact label: "Constancy fails for class 2".
+Math cards exactly:
+"a = 0.90 in both bags"
+"b_A = 3/20, b_B = 1/15"
+"E[R_A] = 0.60, E[R_B] = 0.40"
+"E[â] = 3(0.60) − 2(0.40) = 1.00"
+"Bias = 0.10"
+Caption exactly: "More samples cannot remove this model bias."
+Constraints: preserve all decimal values and signs. Hats/subscripts/fractions clearly typeset. Class-2 inclusion means the chance class2receivesclass1initsset; it is not class2coverage. Do not label eitherpopulationmean as a realizedcount. Finalpanel explicitly violatesclass-lawconstancy; do not imply a failureofthevalidcoverage theorem. Avoid tiny text; use short linebreaks inside formula cards to fit.
