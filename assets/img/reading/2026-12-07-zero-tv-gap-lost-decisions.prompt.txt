@@ -1,0 +1,43 @@
+Use case: scientific-educational
+Asset type: four-panel mathematical comic for a research reading note
+Primary request: Explain how one deterministic compression can preserve total variation but lose decision-relevant information. Make a polished hand-drawn science comic with precisely four panels in a 2-by-2 grid. Warm paper background, clean dark lettering, teal P and orange Q, a curious scientist and a friendly compression machine as recurring characters. Plenty of space for large legible exact fractions. All text English only. No watermarks or production credits.
+
+Overall title (verbatim): "Equal Total Variation, Unequal Decisions"
+
+Panel 1, top left, heading: "1. Merge four states"
+Show four labeled cards, states 1, 2, 3, 4, with a compact table in exact tenths:
+"State     1     2     3     4"
+"P       4/10  3/10  2/10  1/10"
+"Q       3/10  2/10  3/10  2/10"
+Arrows merge states 1 and 2 into A, and states 3 and 4 into B. Output labels:
+"P: (7/10, 3/10)"
+"Q: (5/10, 5/10)"
+Caption: "The machine keeps only A or B."
+
+Panel 2, top right, heading: "2. One score is unchanged"
+Scientist shows a balanced scale. Large exact math labels:
+"TV before = 1/5"
+"TV after = 1/5"
+"TV gap = 0"
+"Equal-prior Bayes error: 2/5 both"
+Speech bubble: "Same sign inside each bin!"
+Small caption: "TV uses half the L1 distance."
+
+Panel 3, bottom left, heading: "3. Curvature reveals a loss"
+Show the compression machine hiding unequal likelihood-ratio cards within bins; a magnifier reveals them. Large exact labels:
+"Pearson chi-square"
+"Before: 1/6"
+"After: 4/25"
+"Gap: 1/150"
+Speech bubble: "The ratios inside a bin still differ."
+Use these numbers exactly; 1/6 is larger than 4/25. No invented bars or inaccurate plotted axes.
+
+Panel 4, bottom right, heading: "4. Change only the prior"
+Scientist turns a dial labeled "P prior = 5/8". Show a raw observer distinguishing state 3 from state 4, while a compressed observer sees only B. Large exact labels:
+"Bayes error"
+"Raw: 29/80"
+"Compressed: 30/80"
+"Extra error: 1/80"
+Final speech bubble: "One preserved score is not every decision."
+
+Constraints: Precisely four panels; all mathematical values and text above accurate and readable. The distributions remain fixed throughout; only the hypothesis prior changes in panel 4. Do not claim the data processing inequality fails. Do not imply the chi-square gap itself equals the Bayes-error gap. Avoid extra formulas or dense tiny text. The title and all labels are English.
