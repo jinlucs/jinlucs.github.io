@@ -1,0 +1,45 @@
+Use case: scientific-educational
+Asset type: four-panel mathematical comic for an English research reading note
+Primary request: Explain with an exact scalar two-layer product why identical first-order output targets can give different finite outputs. Exactly four panels in a readable 2-by-2 grid. Warm paper background, polished hand-drawn illustration, clean dark large lettering. A friendly researcher and two little weight robots labeled a and b appear throughout. Distinguish a in teal and b in orange. Clear multiplication and arrows, not decorative plots. All text English. No watermark, byline or production credit.
+
+Title: "One Linear Target, Two Finite Outputs"
+
+Panel 1, top left, heading: "1. Set one output target"
+Show two serial weight robots both currently 1, with output multiplication.
+Large exact math:
+"y = ab"
+"a = b = 1"
+"Step size = 1/2"
+"Target y = 1/2"
+Show momentum labels u and d for the two weight updates. Explain in a large speech bubble:
+"The linear target needs u + d = 1."
+This panel is a local output-gradient-step target, not a global loss minimum.
+
+Panel 2, top right, heading: "2. Put the step on one side"
+Large exact labels:
+"u = 1, d = 0"
+"a becomes 1/2"
+"b stays 1"
+Show the two updated weights multiplying with a clear equation:
+"Output: (1/2) x 1 = 1/2"
+Caption: "Linear target met. Finite target met."
+
+Panel 3, bottom left, heading: "3. Split the step evenly"
+Large exact labels:
+"u = d = 1/2"
+"a becomes 3/4"
+"b becomes 3/4"
+Show the robots now both 3/4, multiplying:
+"Output: (3/4) x (3/4) = 9/16"
+Show target1/2 beside output9/16, no inaccurate plottedaxis.
+Caption: "Same linear prediction. Extra output: 1/16."
+
+Panel 4, bottom right, heading: "4. Keep the interaction term"
+Researcher circles the final product term of the exact formula. Use a simple readable formula with eta replaced by its numeric value:
+"Exact output = 1 - (u + d)/2 + ud/4"
+"One-sided: ud/4 = 0"
+"Balanced: ud/4 = 1/16"
+Final speech bubble:
+"Linear agreement is not finite agreement."
+
+Constraints: Exactly four panels; all fractions exact; x means multiplication in panels2/3, not a random variable. Starting weights a=b=1, updates a'=1-u/2,b'=1-d/2 in all panels. The target stays1/2. Both allocations have u+d=1 and hence identical first-order predicted output1/2. Balanced actualoutput9/16 is greater than1/2 by1/16. No claim that all optimizers fail or that one-sided updates are generally superior. Do not confuse target error1/16 with squared-errorloss. Do not invent more equations or tiny labels.
