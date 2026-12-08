@@ -38,6 +38,7 @@ Recent conference service includes:
 - **Area Chair**, ICLR 2027
 - **Session Chair**, EMNLP 2026
 - **Reviewer**, ICML 2027
+- **Reviewer**, PAKDD 2027 Research Track
 
 ### Selected Recognition
 - Student Career Success Influencer Award, University of Georgia, 2024
