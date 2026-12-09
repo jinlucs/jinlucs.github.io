@@ -1,0 +1,45 @@
+Use case: scientific-educational
+Asset type: accurate four-panel math comic for an English research reading note
+Primary request: Explain a three-vote information-disclosure calculation. Exactly four panels in a 2-by-2 grid. Polished warm-paper hand-drawn science comic, clean dark large legible labels, a friendly researcher and three small voting robots. Teal plus votes, orange minus votes. All labels English only. No watermark, byline or production credit. Keep generous space and use exact fractions, not invented plots.
+
+Title: "The Vote Count Reveals More Than the Majority"
+
+Panel 1 top left, heading: "1. Reveal only the majority"
+Small premise: "Three independent fair votes"
+Observer sees "Majority: +". Show four equal-probability worlds in a neat table. Highlight the FIRST vote of each row consistently:
+"+ + +"
+"+ + -"
+"+ - +"
+"- + +"
+Caption: "Each row has probability 1/4 given a positive majority."
+Large result: "P(first vote is +) = 3/4"
+
+Panel 2 top right, heading: "2. Reveal the count too"
+Clarify count means sum of plus/minus1 votes, not numberofplusvotes.
+Two cases in separate boxes:
+"Sum = 3: unanimous"
+"P(first vote is +) = 1"
+"Sum = 1: two plus votes"
+"P(first vote is +) = 2/3"
+Speech bubble: "The count changes our confidence."
+
+Panel 3 bottom left, heading: "3. Hard guesses look identical"
+Show researcher using the majority sign as the best guess for the first vote under both disclosure policies. Clear labels:
+"Best average guessing accuracy"
+"Majority only: 3/4"
+"Count revealed: 3/4"
+Speech bubble: "Same guesses. Different confidence."
+Caption: "Accuracy alone misses the extra information."
+
+Panel 4 bottom right, heading: "4. Score probability forecasts"
+Clearly label the metric:
+"Binary squared prediction error"
+"Lower is better"
+Large exact values:
+"Majority only: 3/16"
+"Count revealed: 1/6"
+"Improvement: 1/48"
+Small explanatory caption: "Forecast the probability of the first vote being +."
+Final speech bubble: "A hidden margin means less information."
+
+Constraints: Exactly four panels; every fraction/table accurate; firstvotepositivein3of4panel1rows. Allprobabilitiespanel2conditionalonthegivensum. Panel3accuracyisaverageoverall8equiprobablevotevectors, not a conditionalaccuracyofeachindividualcount. Panel4isoptimalexpected single-component squared error (B-p)^2 for binaryB=1{firstvote+}; no factor2multiclassBrier. Both outputpoliciesstillreveal majority; majority-only doesnotmeanzeroinputleak. Sum3prob1/8,sum1prob3/8 beforeconditioning. Do not invent unseen labels or confusing axes. Do not add cryptographic lock claiming zero leakage.
