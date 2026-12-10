@@ -1,0 +1,41 @@
+Use case: scientific-educational
+Asset type: accurate four-panel mathematical comic for an English research reading note
+Primary request: Explain why strictly contractive transition matrices can still give a large relative pullback error for a nearly erased direction. Exactly four panels in a 2-by-2 grid, polished hand-drawn science comic with warm paper background, clean dark large readable lettering, a researcher and two friendly linear-operator robots. Teal for the exact operator, orange for the perturbed operator. All text English only. No byline, watermark or production credit.
+
+Title: "Contractive Steps Can Hide a Large Gradient Error"
+
+Panel 1 top left, heading: "1. Two strict contractions"
+Show forward chain h0 -> A1 -> h1 -> A2 -> h2, all state cards labeled "(0, 0)".
+Large labels:
+"A1 = diag(1/4, 1/2)"
+"A2 = [(I - P) + delta P] / 2"
+"delta = 1/1000"
+"P projects onto (1, 1)"
+"Both operator norms = 1/2"
+Speech bubble: "The forward trace stays zero."
+
+Panel 2 top right, heading: "2. Reuse the exact pullback"
+Show a cache box labeled "C = A1 A2". Reverse-query arrows go from seed through A2 then A1. Two clear seed-response rows:
+"Seed (1, -1) -> (1/8, -1/4)"
+"Seed (1, 1) -> (1/8000, 1/4000)"
+Caption: "One cache. Different response sizes."
+
+Panel 3 bottom left, heading: "3. Change one small gain"
+Show a dial changing delta from "1/1000" to "11/1000".
+Large labels:
+"Relative operator error = 1%"
+"Both norms still = 1/2"
+"The zero forward trace is unchanged."
+Speech bubble: "A small operator error can hide here."
+
+Panel 4 bottom right, heading: "4. The query determines sensitivity"
+Focus on seed "(1, 1)".
+Large exact comparison:
+"Exact: (1/8000, 1/4000)"
+"Perturbed: (11/8000, 11/4000)"
+"Perturbed gradient = 11 x exact"
+"Relative gradient error = 10 = 1000%"
+Small contrasting mathematical fact: "Seed (1, -1): error = 0"
+Final speech bubble: "Small responses need careful error scales."
+
+Constraints: Exactly four panels. Every fraction exact and readable. Do not confuse the elevenfold perturbed gradient with the tenfold ERROR: ||perturbed-exact|| / ||exact|| =10, not11. Both transitions remain strictcontractionsnorm1/2, perturbedA2also1/2. Relativeoperatorerror1% comes from absoluteerror1/200 dividedbynorm1/2. Deltaisasmalleigenvaluefactor,notstepsize. P isorthogonalprojectorontoplusdirection. Thisisahypotheticaloperatorperturbation,notaclaimactualCotCachehasthiserror. Do not invent plots, extra formulas or tinytext. Alltitles/labels/captionsEnglish.
