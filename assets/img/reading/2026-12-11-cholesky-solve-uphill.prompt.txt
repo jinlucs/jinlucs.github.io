@@ -1,0 +1,47 @@
+Use case: scientific-educational
+Asset type: accurate four-panel mathematical comic for an English research reading note
+Primary request: Explain an exact triangular-preconditioner counterexample and its correction. Exactly four panels in a readable 2-by-2 grid. Warm paper background, polished hand-drawn science comic, clean dark large lettering. A researcher and friendly triangular-matrix robot. Red-orange for an uphill step, teal for the corrected downhill step. All labels English. No byline, watermark or production credit. Use exact fractions and simple arrows, no invented contour plot.
+
+Title: "A Cholesky Solve Can Point Uphill"
+
+Panel 1 top left heading: "1. The matrix is positive definite"
+Large exact matrices:
+"M = [[1, 4], [4, 17]]"
+"R = [[1, 4], [0, 1]]"
+"M = R transpose R"
+"det(M) = 1"
+Show the starting point and loss:
+"x = g = (1, 1)"
+"f(x) = (x1^2 + x2^2)/2 = 1"
+Speech bubble: "The triangular factor is not symmetric."
+
+Panel 2 top right heading: "2. A small shift still goes uphill"
+Define the solve and step clearly:
+"(R + s I) transpose p = g"
+"Update: x - p"
+"s = 1/2"
+"p = (2/3, -10/9)"
+"g dot p = -4/9"
+Caption: "The actual direction is -p: uphill."
+
+Panel 3 bottom left heading: "3. Correct the symmetric part"
+Show sym(R+sI) as [[1+s,2],[2,1+s]] or its two eigenvalues, keeping labels large:
+"Symmetric-part eigenvalues: s + 3, s - 1"
+"Choose s = 2"
+"Eigenvalues: 5 and 1"
+"p = (1/3, -1/9)"
+"g dot p = 2/9"
+Caption: "Now -p is a descent direction."
+
+Panel 4 bottom right heading: "4. Same unit step, different result"
+Clearly both start at x=(1,1), f=1, and use gamma=1.
+Two exact comparison boxes:
+"Shift 1/2:"
+"New x = (1/3, 19/9)"
+"New loss = 185/81 > 1"
+"Shift 2:"
+"New x = (2/3, 10/9)"
+"New loss = 68/81 < 1"
+Final speech bubble: "Check the direction, not just the pivots."
+
+Constraints: Precisely four panels; every matrix/fraction/sign correct. Actual update subtracts p; do not reverse ascent/descent labels. p is solved from TRANSPOSE of R+sI, not R+sI itself. M is prescribed positive-definite scaling data; this is one local solve with numerator equal currentgradient, not a full optimizerhistory. Do not claimtheSPDmatrixisindefinite. For s=1/2 triangularfactorhaspositiveeigenvaluesbutindefinitesymmetricpart; s2symmetricpartpositive. Bothfiniteupdatesuseunitstep. AlllabelsEnglishonly.
