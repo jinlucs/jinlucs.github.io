@@ -1,0 +1,45 @@
+Use case: scientific-educational
+Asset type: four-panel mathematical comic for an English research reading note
+Primary request: Exactly four panels in a clear 2-by-2 grid, explaining why a calibrated scalar reference loss can hide the direction of a better decision. Warm paper background, clean polished hand-drawn educational comic, a researcher and a friendly loss-meter robot. Large readable English lettering, precise fractions and formulas. No byline, watermark or production credit. Use number lines or simple boxes, not decorative plots.
+
+Title: "What a Reference Loss Cannot Identify"
+
+Panel 1 top left heading: "1. Opposite data, equal reference cost"
+Show definition boxes:
+"xi in [-2, 2]"
+"Loss = (theta - xi)^2"
+"Reference theta = 0"
+Two contrasting worlds with correct labels:
+"xi = +1: reference cost = 1"
+"xi = -1: reference cost = 1"
+Speech bubble: "The cost hides the sign."
+
+Panel 2 top right heading: "2. Calibrate with four independent costs"
+Show four cards each labeled "1", then:
+"t = max(1, 1, 1, 1) = 1"
+"Choose q = 1/2 before seeing data"
+"Coverage >= 1 - (1/2)^4 = 15/16"
+"Known upper cost = 4"
+Large boxed probability constraint:
+"P([-1, 1]) >= 1/2"
+Caption: "Coverage is over calibration samples."
+
+Panel 3 bottom left heading: "3. The exact robust choice"
+Large clear formula:
+"R(theta) = (|theta| + 1)^2/2 + (|theta| + 2)^2/2"
+"= theta^2 + 3|theta| + 5/2"
+"Robust minimizer: theta = 0"
+"R(0) = 5/2; R(1) = 13/2"
+Caption: "A valid bound need not find the best decision."
+
+Panel 4 bottom right heading: "4. Even an oracle CDF misses the sign"
+Show a number line from -1 to +1, both endpoints distinct and correctly placed. Explain:
+"Exact reference-cost CDF: cost is always 1"
+"Allowed support: [-1, 1]"
+"R_oracle(theta) = (|theta| + 1)^2"
+"Still chooses theta = 0"
+True positive-world comparison:
+"True xi = +1: V(0) = 1; V(1) = 0"
+Final speech bubble: "Sharper certificate. Same hidden direction."
+
+Constraints: Exactly four panels. All text English only. xi and theta may be typeset as Greek symbols. Distinguish reference cost from true risk and robust bound. Panel2 coverage fifteen sixteenths is a distribution-free lower bound, not posterior confidence or coverage conditioned on the four ones. q is fixed before data. P([-1,1]) is at least one half, not exactly one half; support remains [-2,2] until panel4's oracle case. Each formula and sign must be exact. In panel4 stochastic-dominance ambiguity allows all laws on [-1,1], not only endpoints. Do not claim the raw observations themselves hide the sign; the scalar reference costs hide it. No claims about all reference choices or all CADRO instances.
