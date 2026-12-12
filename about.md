@@ -37,6 +37,7 @@ Recent conference service includes:
 
 - **Area Chair**, ICLR 2027
 - **Session Chair**, EMNLP 2026
+- **Technical Program Committee Member**, DAC 2027
 - **Reviewer**, ICML 2027
 - **Reviewer**, PAKDD 2027 Research Track
 
