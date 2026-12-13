@@ -1,0 +1,45 @@
+Use case: scientific-educational
+Asset type: accurate four-panel math comic for an English optimization research note
+Primary request: Exactly four panels in a readable 2-by-2 grid. Explain a nonconvex quadratic on a symmetric L1 unit ball and its equivalent convex negative-threshold test. Warm paper background, clear hand-drawn science comic, a researcher and a friendly certificate robot. Large readable English text with exact matrices, fractions and signs. No byline, watermark or production credit. Prefer equation boxes over invented contour plots.
+
+Title: "A Convex Test for One Negative Direction"
+
+Panel 1 top left heading: "1. One negative eigenvalue"
+Definition boxes:
+"H = [[1, -2], [-2, 1]]"
+"f(x) = x transpose H x"
+"|x1| + |x2| <= 1"
+"Eigenvalues: -1 and 3"
+Small comparison:
+"Every vertex: f = 1"
+"x = (1/2, 1/2): f = -1/2"
+Speech bubble: "The best point is between vertices."
+
+Panel 2 top right heading: "2. Normalize the negative direction"
+Main question: "Is min f <= -alpha?  alpha > 0"
+"H = 3I - 2 h h transpose"
+"h = (1, 1)"
+"y = x / (h transpose x)"
+"y1 + y2 = 1"
+Large boxed convex test:
+"C_alpha = min [3(y1^2 + y2^2) + alpha(|y1| + |y2|)^2]"
+Label under box: "subject to y1 + y2 = 1"
+"Answer YES exactly when C_alpha <= 2"
+
+Panel 3 bottom left heading: "3. Solve the convex test exactly"
+"y = (1/2, 1/2)"
+"C_alpha = 3/2 + alpha"
+Two clearly labeled test rows:
+"alpha = 1/4: C_alpha = 7/4 <= 2  YES"
+"alpha = 3/4: C_alpha = 9/4 > 2  NO"
+Caption: "These are convex test values, not f(x)."
+
+Panel 4 bottom right heading: "4. Certify the original global minimum"
+"u = x1 + x2; v = x1 - x2"
+"f = -u^2/2 + 3v^2/2 >= -1/2"
+"because |u| <= 1"
+"Global minimum = -1/2"
+"Attained at x = +(1/2, 1/2) and -(1/2, 1/2)"
+Final speech bubble: "Homogeneity and the symmetric ball make it work."
+
+Constraints: Precisely four panels, all labels English only. x transpose H x, not an extra one-half prefactor. H eigenvalues minus one and three. Normalized h transpose y=1, and y's L1 norm need not be <=1: it is penalized in the convex objective. C_alpha minimized under the equality constraint; compare its value to positive two. Original thresholds are negative: -1/4 is reachable; -3/4 is not. Global minimum minus one half, both stated minimizers correct. No claim this tiny example proves NP-hardness or solves general quadratics with linear terms. No inaccurate diamond drawing required.
