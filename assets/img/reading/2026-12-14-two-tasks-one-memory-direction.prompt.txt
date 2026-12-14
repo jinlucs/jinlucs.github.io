@@ -1,0 +1,48 @@
+Use case: scientific-educational
+Asset type: precise four-panel mathematical comic for an English reading note
+Primary request: Exactly four panels in a readable 2-by-2 grid explaining a two-task continual kernel-regression example with one fixed memory direction. Warm paper background, polished hand-drawn educational comic, researcher and friendly memory robot. Large clean readable English labels and exact fractions. Equation boxes and simple state arrows, no invented contour plot. No byline, watermark or production credit.
+
+Title: "Two Tasks, One Memory Direction"
+
+Panel 1 top left heading: "1. The full model fits both tasks"
+"Prediction: f_w(x) = w transpose x"
+Two data cards:
+"Task A: a = (1, 0), label 0"
+"Task B: b = (1, 1), label 2"
+"Full solution: w* = (0, 2)"
+"L_A(w*) = L_B(w*) = 0"
+Speech bubble: "The tasks are jointly realizable."
+
+Panel 2 top right heading: "2. Keep only one kernel direction"
+"Linear kernel: k(x, z) = x dot z"
+"Coreset = {a}  =>  w = (c, 0)"
+"L_A(c) = c^2"
+"L_B(c) = (c - 2)^2"
+"Movement penalty: (c - c_old)^2"
+Two exact update rules:
+"Task A: c -> c/2"
+"Task B: c -> (c + 2)/2"
+Caption: "Fit the current task; penalize movement."
+
+Panel 3 bottom left heading: "3. Approach a stable two-point cycle"
+Show two clearly labeled states with directed transitions:
+Left state: "After A: c = 2/3"
+Right state: "After B: c = 4/3"
+Arrow from left to right labeled "Task B".
+Arrow from right to left labeled "Task A".
+Below, compare Task A loss:
+"After A: L_A = 4/9"
+"After B: L_A = 16/9"
+"Increase = 4/3"
+Caption: "Stable does not mean no forgetting."
+
+Panel 4 bottom right heading: "4. A direction is still missing"
+Large exact mean-loss identity:
+"Mean task loss = [L_A(c) + L_B(c)]/2"
+"= (c - 1)^2 + 1 >= 1"
+"At the cycle: mean loss = 10/9"
+"Average coefficient c = 1: mean loss = 1"
+"Full model w* = (0, 2): mean loss = 0"
+Final speech bubble: "Averaging shrinks oscillation. More memory can restore the missing direction."
+
+Constraints: Exactly four panels, English only, correct all signs, fractions, targets and arrows. Coreset fixes representation span; it does not replay both tasks in every objective. Proximal penalty coefficient is lambda=1 here and is around the previous coefficient, not around zero. Limiting two-cycle is 2/3 afterA, 4/3 afterB; all losses use unscaled squared error, no one-half factor except averaging the two task losses. Increase4/3 is Task A one-visit loss increase, not the paper's historical forgetting F(t). Mean loss10/9 at either phase, coresetminimum1, fullminimum0. More memory means adding input b to the fixed kernel basis; do not claim any extra arbitrary point guarantees success. No false global-convergence claim for the one-direction model.
