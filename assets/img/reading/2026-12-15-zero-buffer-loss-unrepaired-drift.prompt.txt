@@ -1,0 +1,36 @@
+Use case: scientific-educational
+Asset type: four-panel mathematical comic for an English research reading note.
+Create a polished 2-by-2 comic, read left-to-right then top-to-bottom, with clear generous panels and a restrained ink-and-watercolor style. A friendly research scientist and a small maintenance robot inspect two coordinate probes. The mathematics must dominate; use large, crisp typeset English labels. No Chinese or extra invented prose. White background, dark ink, teal for teacher and repaired states, warm orange for drift. Distinguish a solid stored e1 probe from a dashed unstored e2 probe. Square or landscape composition with enough space for equations. Render ln, minus signs, subscripts and fractions clearly. No watermark or byline.
+
+Title above the grid: "ZERO BUFFER LOSS, UNREPAIRED DRIFT"
+Small shared legend below title: "z(x) = (s + p)ᵀx     q(x) = 1 / (1 + exp(-z(x)))     L = ln 3"
+
+Panel 1, heading "1. SHARED DRIFT"
+Teacher card: "Teacher: s = p = (0, 0)"
+Teacher card second line: "q(e₁) = q(e₂) = 1/2"
+Scientist moves the shared lever while the private box is locked.
+Drift card: "Now: s = (L, L), p = (0, 0)"
+Drift card second line: "q(e₁) = q(e₂) = 3/4"
+
+Panel 2, heading "2. REPAIR ONE ANCHOR"
+Show only e1 entering the robot's buffer and an adjustment to the first private coordinate.
+Exact math labels: "Buffer: {e₁}" and "Minimum-norm repair: p = (-L, 0)"
+Result card: "q(e₁) = 1/2" and "Buffer KL = 0"
+
+Panel 3, heading "3. THE UNSEEN DIRECTION"
+Scientist tests dashed e2 outside the buffer, and the orange gauge still reads 3/4.
+Exact math labels: "q(e₂) = 3/4" and "KL = (1/2) ln(4/3) ≈ 0.14384"
+Callout: "Zero buffer loss can leave drift."
+Small note: "Full repair is also a minimizer."
+The KL is from the teacher Bernoulli(1/2) to current Bernoulli(3/4), natural logs, temperature one.
+
+Panel 4, heading "4. COVER BOTH DIRECTIONS"
+Show both e1 and e2 entering the buffer and both private coordinates available for adjustment.
+Exact math labels: "Buffer: {e₁, e₂}" and "Full private capacity"
+Correction card: "p = (-L, -L)" and "s + p = (0, 0)"
+Result card: "q(x) = 1/2 for all x"
+Small scope note: "In this linear model."
+
+Accuracy constraints: q is always the first-class probability. Teacher probability remains 1/2. Shared state after drift remains (L,L) during repair; no shared rollback. Panel 2 uses specifically the minimum-norm exact minimizer; do not imply all zero-buffer-loss solutions fail. Panel 3 is evaluated after Panel 2 and still uses p=(-L,0). Panel 4 assumes a two-coordinate private vector, not a capacity-constrained adapter. Use exactly four numbered panels and the specified English labels. Do not add an accuracy claim, global nonlinear guarantee, or process credits.
+
+Final panel details: in panel 4 both e1 and e2 probes must be solid teal and both labeled "stored". Its adjustment card follows panel 2: "p₁: -L (unchanged)" and "p₂: 0 → -L". Panels 1–3 retain dashed e2 labeled "unstored".
