@@ -1,0 +1,39 @@
+Use case: scientific-educational
+Asset type: four-panel mathematical comic for an English research reading note.
+Create exactly four panels in a 2-by-2 grid, read left-to-right then top-to-bottom. Crisp generous mathematical cards, friendly scientist and small robot comparing two sketch machines. Elegant restrained ink-and-watercolor style, white background. Use orange for rank-one spectrum, teal for balanced rank-two spectrum. Large legible typeset English only, exact fractions and signs, no extra prose, no watermark/byline. The cartoon must explain the mathematics, not imply an actual privacy guarantee. Keep paired values aligned and colors consistent.
+
+Main title: "LOWER VARIANCE, LARGER PRIVACY TEST"
+Legend directly under title: "Two Gaussian probes     t = 1/(2σ)"
+
+Panel 1 heading: "1. SAME MEAN, HALF THE VARIANCE"
+Draw two spectrum cards, with orange bars of heights 1 and 0, and teal bars both height1/2. Both spectral bars are normalized squared singular values, not singular values.
+Orange card labels: "Rank one: (1, 0)" and "E[Y₁] = 1     Var(Y₁) = 1"
+Teal card labels: "Balanced: (1/2, 1/2)" and "E[Y₂] = 1     Var(Y₂) = 1/2"
+
+Panel 2 heading: "2. EXACT TAGGED TESTS"
+Scientist and robot reveal a tag Y next to a Gaussian gauge. A compact formula card defines what is tested:
+"Hᵢ(t) = E[2Φ(t/√Yᵢ) − 1]"
+Orange formula: "H₁(t) = 1 − exp(−√2 t)"
+Teal formula: "H₂(t) = 1 − (1 + t) exp(−2t)"
+Small note: "Tagged total variation. Larger = easier to distinguish."
+
+Panel 3 heading: "3. AT NOISE σ = 1"
+Small label: "t = 1/2"
+Scientist sees orange value taller than teal value; numeric cards dominate.
+Orange: "H₁ ≈ 0.50693"
+Teal: "H₂ ≈ 0.44818"
+Result text: "Rank one is larger."
+
+Panel 4 heading: "4. AT NOISE σ = 1/4"
+Small label: "t = 2"
+Scientist and robot notice teal value now slightly taller than orange. If bars are shown, both must be close and teal slightly higher.
+Orange: "H₁ ≈ 0.94089"
+Teal: "H₂ ≈ 0.94505"
+Result text: "Balanced is larger."
+Small note: "Variance stays 1 versus 1/2."
+
+Footer below grid: "A tagged comparison, not a released-training privacy guarantee."
+
+Accuracy constraints: H is a tagged Gaussian total-variation comparison at likelihood-ratio threshold1, not a KL divergence, accuracy score, epsilon or an actual released training privacy curve. The same two-probe laws are used in all panels. Changing σ changes t only, not spectral weights or sketch variance. The square root in exp(−√2 t) covers2 only, with t outside that square root. In E[2Φ(t/√Yᵢ)−1] the square root coversYᵢ. Exact four-panel count, English only, all digits and inequalities correct. Do not add confidence intervals or training experiment claims.
+
+The normalized null Gaussian next to the bell curve in panel 2 is labeled "U | Y ~ N(0, 1)". Its variance is1. The noise multiplier sigma affects the alternative mean through 1/(sigma sqrt(Y)); do not label this normalized null as N(0,sigma^2).
