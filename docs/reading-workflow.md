@@ -84,3 +84,13 @@ links when available. Distinguish main conference, Findings, workshop, accepted
 and published. Do not expose private reviews, budgets or email links publicly.
 Respect any stated embargo/announcement date. Do not send emails. When there is
 no new verified news, keep the news unchanged.
+
+Check own-author "decision available" notifications even when their subjects do
+not contain "accepted" or "congratulations". Verify the actual decision, venue,
+and announcement restrictions; a subject alone is insufficient. If a search
+preview is truncated, use the existing conversation's list endpoint as needed
+to read the decision paragraph. Avoid full-message fetches unless the user
+explicitly requests full-body content. Suppress reviewer-operation details,
+credentials, and authentication links before displaying or saving results.
+Deduplicate by stable paper identifiers as well as titles, since preprints may
+be renamed. Record safe decision evidence and the publication outcome locally.
