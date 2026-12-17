@@ -1,0 +1,35 @@
+Use case: scientific-educational
+Asset type: four-panel mathematical comic for an English research reading note.
+Create exactly four panels in a clean 2-by-2 grid, left-to-right then top-to-bottom. A friendly scientist and small robot pass spectra through a curved folding machine and count gradient calls. Polished restrained ink-and-watercolor, white background, clear large typeset mathematical cards, generous spacing. Orange for spectrum A, teal for spectrum B, neutral dark ink for the shared transform. All visible text English only, no invented prose, no watermark/byline. Exact fractions and minus signs matter. Do not draw an extra fifth panel.
+
+Main title above grid: "ONE SPECTRAL FOLD, TWO GRADIENT CALLS"
+Small legend: "Exact quadratics. Tuned parameters."
+
+Panel 1 heading: "1. SAME CONDITION NUMBER"
+Draw two cards with three eigenvalue markers each, correctly positioned or clearly listed.
+Orange card: "A: (1, 9, 9)"
+Teal card: "B: (1, 5, 9)"
+Shared label: "κ = 9 for both"
+Small note on two lines: "Baseline Heavy-Ball (asymptotic)" then "1/2 per gradient call". Show the orange A entries as an unconnected list of three eigenvalue markers labeled1,9,9, without a horizontal connecting line that could suggest different positions for the repeated9.
+
+Panel 2 heading: "2. FOLD THE SPECTRUM"
+Show a curved folding machine with the exact map "T(λ) = λ − λ²/10" and setting "α = 1/20".
+Exact arrow labels: "1 → 9/10", "5 → 5/2", "9 → 9/10".
+Below it show two small numbered gradient query tickets joined by a forward dependency arrow.
+Caption: "One transformed update = 2 original gradient calls"
+
+Panel 3 heading: "3. A: ALL DIRECTIONS MEET"
+Orange transformed card: "(9/10, 9/10, 9/10)"
+Parameter card: "η = 10/9     β = 0"
+Show all three directions landing on the zero target after a single transformed step.
+Result: "x₁ = 0"
+Caption: "Exact solution in 2 gradient calls"
+
+Panel 4 heading: "4. B: THE MIDDLE SURVIVES"
+Teal transformed card: "(9/10, 5/2, 9/10)"
+Parameter card: "η = 5/8     β = 1/16"
+Exact label: "Asymptotic factor per update: 1/4"
+Exact conversion: "Per gradient call: √(1/4) = 1/2"
+Caption: "Same per-call asymptotic factor as baseline"
+
+Accuracy constraints: panel4 rates are asymptotic factors, not exact finite-step norm contractions. Never say B gains nothing at finite budgets. A's x1=0 uses zero momentum and its own tuned step; B uses different tuning. Spectra are Hessian eigenvalues, not singular values or probabilities. The polynomial map has -λ²/10 (not -λ/10 or -λ²/20). All three mapping arrows accurate. Gradient query 2 depends on query1; do not show independent/parallel calls. Keep exactly four panels and all specified fractions clear. Do not add a global nonlinear convergence claim, objective-loss monotonicity claim, or production credits.
