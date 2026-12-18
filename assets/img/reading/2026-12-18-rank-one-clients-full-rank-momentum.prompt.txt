@@ -1,0 +1,14 @@
+Use case: scientific-educational
+Asset type: four-panel mathematical comic for an English research reading note.
+Primary request: Explain an exact single-synchronization example: four rank-one client momentum matrices average to a full-rank matrix. Use an elegant hand-drawn editorial comic, warm ivory paper, dark navy ink, teal and orange accents, friendly small robot researchers. A generous 2-by-2 panel layout, clean large readable mathematical typesetting, all English, no watermark. Landscape canvas. Keep every exact label below; add no other equations or prose.
+Overall title: "Rank-One Clients, Full-Rank Average"
+Panel 1 heading: "1. Four simple clients"
+Scene: Four small robots each hold one different coordinate tile, numbered 1, 2, 3, 4. Four distinct colored coordinate directions. All four tiles travel to the server. Exact labels: "M_k = e_k e_k^T", "k = 1, 2, 3, 4", "Each: rank 1, norm 1", "Local rank-2 compression: exact". Here norm means Frobenius norm; use the text exactly and do not label the client budget as rank 1.
+Panel 2 heading: "2. Average at the server"
+Scene: Server robot combines all four colored coordinate directions into a four-by-four diagonal matrix with 1/4 in each diagonal position and zeros elsewhere. Matrix must have exactly four rows and four columns. Exact labels: "G = (M_1 + M_2 + M_3 + M_4)/4", "G = I_4/4", "rank(G) = 4", "Four singular values: 1/4".
+Panel 3 heading: "3. Keep only two directions"
+Scene: Server retains two colored diagonal entries and drops two. Show four-by-four diagonal matrix diag(1/4, 1/4, 0, 0). Exact labels: "Best rank-2 approximation", "G_hat = diag(1/4, 1/4, 0, 0)", "Relative Frobenius error", "1/sqrt(2) ≈ 70.7%". The percent is relative norm error, not discarded energy; never call it energy. Equal singular values permit any two-dimensional subspace; this is one best approximation.
+Panel 4 heading: "4. Set an error budget"
+Scene: Robot measures a target of 10% on a gauge and restores all four coordinate tiles, with four colored checkmarks. Exact labels: "Target: at most 10% relative error", "R_q = sqrt(1 - q/4)", "R_q <= 0.10 requires q = 4", "Local rank does not fix server rank".
+Footer: "An ideal rank-truncation example at one synchronization."
+Constraints: This is an ideal best-rank truncation calculation, not a simulated algorithm or convergence-failure claim. Panel numbering and all fractions must be exact. Use mathematical glyphs for transpose, square root, subscripts, and less-than-or-equal if easier, preserving meaning. No Chinese, author byline, production-process text, extra panels, fake citations, error bars, experimental claims, or misleading communication lower-bound claim. Maintain ample spacing and visible panel boundaries.
