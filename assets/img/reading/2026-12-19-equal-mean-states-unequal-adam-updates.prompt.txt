@@ -1,0 +1,14 @@
+Use case: scientific-educational
+Asset type: a four-panel mathematical comic for an English research reading note.
+Primary request: Explain a single-coordinate toy comparison of compressing a second moment versus compressing a normalized Adam update. Elegant hand-drawn editorial comic with warm ivory paper, navy ink, teal and orange accents, friendly small robot researchers, generous 2-by-2 panel layout. Large precise readable typography, visible panel boundaries, no watermark. Landscape canvas. All text English. Include only the labels specified below. Fractions, probabilities, branch counts, and expectations must be exact.
+Overall title: "Same Mean, Different Updates"
+Panel 1 heading: "1. Exact state"
+Scene: One robot holds three separate labeled containers. Exact labels: "m = 1/2", "v = 1", "u = m/sqrt(v) = 1/2". A small label reads "One coordinate; epsilon = 0".
+Panel 2 heading: "2. Round the second moment"
+Scene: A branching arrow from v=1 leads to exactly two containers, one low and one high. Low branch label "v_q = 1/4" and "Probability 5/8"; high branch label "v_q = 9/4" and "Probability 3/8". Below them show "E[v_q] = 1" and "The moment is unbiased". Keep m=1/2 unchanged.
+Panel 3 heading: "3. Reconstruct the update"
+Scene: The two containers pass through a robot's square-root-and-division machine. Low-v branch yields "(1/2)/sqrt(1/4) = 1"; high-v branch yields "(1/2)/sqrt(9/4) = 1/3". Preserve their corresponding probabilities 5/8 and 3/8. Main result "E[u_raw] = 3/4", then "3/4 > 1/2". A short label says "Unbiased v does not mean unbiased u".
+Panel 4 heading: "4. Round the update instead"
+Scene: Directly round exact u=1/2 to two stored levels. Low branch "u_q = 1/3", "Probability 3/4"; high branch "u_q = 1", "Probability 1/4". Bottom result "E[u_q] = 1/2". A robot points to a balanced scale. Do not imply every future trajectory is unbiased.
+Footer: "A toy storage/readout comparison, not the paper's four-bit codebook."
+Constraints: Four panels only. No claim of a reproduced experiment, convergence guarantee, universal advantage, or actual current-step application order. This comic compares two simple two-level quantizers on stored state. All branches must show correct probabilities. Use square-root glyphs and subscripts if clearer, preserving exact mathematics. No extra equations, invented labels, Chinese text, bylines, or production-process claims.
