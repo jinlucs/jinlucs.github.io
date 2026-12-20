@@ -1,0 +1,14 @@
+Use case: scientific-educational
+Asset type: four-panel mathematical comic for an English research reading note.
+Primary request: Explain an exact linear one-class detector example. Two held-out inputs have equal initial residuals and equal movement lengths, but opposite movements worsen a normal false alarm and create a missed anomaly. Warm ivory paper, navy ink, teal and orange accents, friendly robot researchers, elegant hand-drawn editorial comic. Spacious landscape 2-by-2 layout with four visible panel boundaries and large legible exact mathematical labels. No watermark or byline. All English.
+Overall title: "Equal Scores, Opposite Training Effects"
+Panel 1 heading: "1. Same starting score"
+Show two distinct labeled tokens, teal N (held-out normal) and orange A (held-out anomaly), both initially at residual 3/5. They may occupy separate parallel rows for clarity. Exact labels: "Center c = 1", "Residual r = phi - 1", "r_N = r_A = 3/5", "s_N = s_A = 9/25".
+Panel 2 heading: "2. Train on one normal"
+Show a robot training only on x_0, not on N or A. Exact labels: "x_0 = (1, 0)", "w_0 = (0, 2)", "Two gradient steps: eta = 1/2", "w_2 = (3/4, 2)", "K_N = +3/5", "K_A = -3/5". The opposite signs of these equal-magnitude couplings must be clear.
+Panel 3 heading: "3. Equal motion, opposite directions"
+Use two spacious symbolic arithmetic cards, with no quantitative axes, tick marks, number lines or proportional-distance graphics. Top card teal: N at left; exact equation "3/5 + 9/20 = 21/20", a separate short right-pointing arrow, exact label "Delta r_N = +9/20". Bottom card orange: A at left; exact equation "3/5 - 9/20 = 3/20", a separate short left-pointing arrow, exact label "Delta r_A = -9/20". Both direction arrows have the same physical length. Above both cards, retain "Accept when |r| <= 1/2". Fractions, signs and equalities must be exact.
+Panel 4 heading: "4. Different errors"
+Show the teal N token outside and orange A token inside a simple acceptance boundary, with a robot pointing to their exact scores. Exact labels: "Normal: 441/400 > 1/4", "False alarm", "Anomaly: 9/400 < 1/4", "Missed anomaly", "Training score: 1/16".
+Footer: "Exact linear example. Training uses only x_0; N and A are held out."
+Constraints: Four panels only. All fractions, signs, labels, arrows and score inequalities exact. Use Greek phi/eta, subscripts and delta glyphs if clearer while preserving meaning. Do not claim the false alarm is newly created: it was already outside initially and gets worse. No claim about a simulated neural network, a convergence counterexample to a theorem, or a reproduced experiment. No extra equations, Chinese, production-process claims or citations.
