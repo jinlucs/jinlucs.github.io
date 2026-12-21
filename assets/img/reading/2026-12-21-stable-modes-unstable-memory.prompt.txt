@@ -1,0 +1,14 @@
+Use case: scientific-educational
+Asset type: four-panel mathematical comic for an English research reading note.
+Primary request: Explain a scalar switched-quadratic memory example. Two fixed modes are asymptotically stable alone, but alternating their two-by-two transition matrices is unstable. A separate capped-write rule with forgetting gives a uniform bound. Elegant hand-drawn editorial comic, warm ivory paper, dark navy ink, teal and orange accents, friendly robot researchers, spacious landscape 2-by-2 four-panel layout. Large precise mathematical labels, visible panel borders, no watermark, byline or Chinese. Use only the labels specified below, with Greek glyphs/subscripts if clearer.
+Overall title: "Stable Alone, Unstable in Alternation"
+Panel 1 heading: "1. Test each mode alone"
+Show two separate robot machines, one marked A_1 and one A_2, each with a repeated-loop symbol. Exact labels: "alpha = eta = 1/2, theta = 1", "lambda_1 = 1/4", "lambda_2 = 2", "rho(A_1) = rho(A_2) = 1/2", "Each fixed mode tends to zero". This is asymptotic stability, not a claim that every single step contracts Euclidean norm. Do not depict monotonic one-step shrinking.
+Panel 2 heading: "2. Alternate the modes"
+Show an ordered sequence of A_1 then A_2 then A_1 then A_2. Exact labels: "P = A_2 A_1", and the exact 2-by-2 matrix P with row1 entries -1/2,-1/2 and row2 entries -5/8,-3/4. Ensure exactly two rows and two columns. The order of multiplication must be correct.
+Panel 3 heading: "3. A cycle has a growing direction"
+Show a robot examining a sign-flipping expanding arrow pair, not a quantitative plot. Exact labels: "rho(P) = (5 + sqrt(21))/8", "approximately 1.198 > 1", "Growth after an initial transient". The square root applies only to 21. The number 1.198 is rounded; do not use an exact equality before it. Do not imply every initial direction grows or that the growth is monotonic from step one.
+Panel 4 heading: "4. Bound every write"
+Show a separate guarded memory robot with a clamp labelled "|u_t| <= 1" and forgetting labelled "1/2". Exact labels: "w_t = (1/2) w_(t-1) + u_t", "If |w_0| <= 2, then |w_t| <= 2", "A separate capped-write rule". This is a weight bound, not a retention or contraction claim. No momentum cap is implied.
+Footer: "Exact scalar quadratic example. The capped rule is a separate update."
+Constraints: Four panels only. All fractions, signs, matrix entries, multiplication order, subscripts, inequality signs and rounded-value notation must be exact. Avoid numerical axes or plots requiring precise scales. Do not claim the original paper is wrong; it explicitly warns about switching. No experimental-performance claims, fake source quotes, process narration, extra equations or extra labels.
