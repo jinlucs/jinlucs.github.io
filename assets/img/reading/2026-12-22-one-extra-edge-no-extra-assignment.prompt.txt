@@ -1,0 +1,24 @@
+Use case: scientific-educational. Create a polished four-panel mathematical comic for a research reading note, in a clear 2 by 2 layout, landscape canvas with generous gutters, cream paper background, dark ink, teal block accents and orange for one unusable bridge. Friendly small mathematician characters guide the reader; diagrams and exact labels dominate. All text must be English. Large crisp typography; no branding, dates, production credits or extra claims.
+
+Overall title, exactly: "One Extra Edge, No Extra Assignment"
+
+Panel 1, heading "1. Calibrate the cutoff". A mathematician points to nine ordered tokens labeled 1, 2, 3, 4, 5, 6, 7, 8, 9. Highlight the eighth token, 8. Display exactly "m = 9, alpha = 1/5", "k = ceil(10 x 4/5) = 8", and "q = 8". Caption "Illustrative calibration scores". This is a realized cutoff, not a posterior probability; do not show any probability claim about the test graph.
+
+Panel 2, heading "2. Nine retained edges". Display a precise 4 by 4 adjacency matrix, with row labels r1,r2,r3,r4 on the left and column labels c1,c2,c3,c4 above. The four matrix rows are exactly:
+1 1 0 0
+1 1 1 0
+0 0 1 1
+0 0 1 1
+Teal shaded squares mark the top-left and bottom-right 2 by 2 blocks. Only entry row2,col3 is orange and has an orange pointer reading "Extra edge: r2 to c3". Caption "One connected graph; four perfect matchings". Show no other entries or edges. Matrix is authoritative.
+
+Panel 3, heading "3. Try the extra edge". Show "Fix r2 to c3" as an orange badge, with c3 visibly reserved. Below show exactly two remaining row nodes r3 and r4 on the left and one available column node c4 on the right. Two teal arrows r3 to c4 and r4 to c4. Do not add any other available column. A mathematician gestures to the collision. Text exactly "Two rows, one available column" and "No perfect matching uses this edge". This diagram isolates a contradiction, not the entire remaining graph.
+
+Panel 4, heading "4. Keep only feasible edges". Display the pruned 4 by 4 matrix with the same row/column labels, rows exactly:
+1 1 0 0
+1 1 0 0
+0 0 1 1
+0 0 1 1
+Teal highlight the two diagonal 2 by 2 blocks; no orange entry remains. Display "8 edges; two independent choice blocks", "2! x 2! = 4", and "Same accepted assignments". Small text "r2 can match c1 or c2". Independence means combinatorial choice, not statistical posterior independence; do not claim probabilities or posterior independence.
+
+Footer exactly "An exact four-item matching example."
+Ensure every matrix cell and all arithmetic are correct. Do not draw a cost matrix, alternative panels, watermarks, source logos, or speech bubbles repeating the whole text. Make the narrative readable at webpage width.
