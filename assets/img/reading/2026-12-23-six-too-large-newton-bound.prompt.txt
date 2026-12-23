@@ -1,0 +1,15 @@
+Use case: scientific-educational. Create a polished four-panel mathematical comic, a clear 2 by 2 layout on a wide landscape canvas, ivory paper, navy ink, teal for valid calculations, orange for the invalid raw substitution. A thoughtful mathematician and a small robot guide the reader. Diagrams and equations dominate; clean large readable type, ample gutters, no logos, dates, production credits, or extra claims. All text must be English. Natural logarithms throughout.
+
+Title exactly: "Six Is Too Large for the Newton Bound"
+Small subtitle exactly: "K = [-1, 1], beta = 1/3"
+
+Panel 1 heading "1. Reach the outside state". A number line shows the feasible interval from -1 to 1 in teal, with a start dot at 1 and a separate state dot at 5. An arrow from 1 to 5 says "Newton state"; an arrow from5 back to1 says "Predict by projection". These dots are positions, not loss values. Add the small label "Schematic, not to scale" near this number line. Exact equation cards: "lambda = 5/108", "First loss: -log(2+x)", "h1 = -1/3, A1 = 1/12", "z2 = 1 - 12(-1/3) = 5", "x2 = 1". Show no loss curve at5. Small character points to the difference between optimization state and feasible prediction.
+
+Panel 2 heading "2. The raw substitution fails". A robot at the feasible point x2=1 receives a loss card "Second loss: -log(2-x)". Show "g = w = 1" and "Comparator u = -1". A large orange calculation card reads exactly "raw b = 1(5+1) = 6", "Q(b) = b - b^2/6", "Q(6) = 0 < log(3)". Caption exactly "Actual loss difference: log(3)". The last inequality is a failed upper bound; label it "Invalid upper bound" in orange. Never evaluate this loss at5; only atx2=1andcomparatoru=-1.
+
+Panel 3 heading "3. Normalize the gradient". A mathematician uses a dial labeled "Normalize w to h" with endpoint labels "w = 1" and "h = 1/3". Do not label this dial gradient g, because the observed gradient stays1. Exact equation cards "GD = 2", "s = w(z-x) = 4", "h = 1 / (1+4/2) = 1/3", and "b = h(z-u) = (1/3) x 6 = 2". Use a clear multiplication sign for x in arithmetic; x as the variable in w(z-x) remains a normal variable. Caption "Same state. Same comparator. Bounded term." No probability claims or general regret guarantee in the drawing.
+
+Panel 4 heading "4. The bound holds". Large teal calculation card exactly "Q(2) = 2 - 4/6 = 4/3" and "log(3) < 4/3". Under it, a smaller card: "For every u in [-1,1]:", "1-u <= (5-u)/3 <= 2". A small number-line bar labeled "Allowed upper limit: 2" marks2, contrasting a faint orange6outside. Add the small label "Schematic, not to scale" near this line. Caption "The normalization controls the inner product." This is a loss-bound example; do not imply a proved runtime speedup or that smaller gradient means smaller Newton movement.
+
+Footer exactly: "An exact two-round example. Losses are evaluated at feasible predictions."
+Preserve every sign, fraction, label and equation. Panel1 firstloss uses PLUS; panel2 secondloss uses MINUS. Do not invent extra equations, change6to5, dropceilings, labelz5asf(5), or add model-training process narration. Make the layout readable at a webpage width, with English-only labels.
