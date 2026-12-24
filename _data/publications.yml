@@ -1,3 +1,20 @@
+- bibkey: liu2026hometwin
+  type: inproceedings
+  title: 'HomeTwin: Interaction-Aware Synthetic Data Generation for Multi-Resident
+    Smart Homes'
+  authors:
+  - Zishuai Liu
+  - Ruili Fang
+  - Jin Lu
+  - Fei Dou
+  authors_html: Zishuai Liu, Ruili Fang, <strong>Jin Lu</strong>, Fei Dou
+  year: 2026
+  month: 12
+  venue: Companion of the 2026 ACM International Joint Conference on Pervasive and
+    Ubiquitous Computing
+  url: https://doi.org/10.1145/3798063.3837332
+  note: Published online December 22, 2026
+  sort_key: 202612
 - bibkey: zhang2026roots
   type: inproceedings
   title: 'Roots Beneath the Cut: Uncovering the Risk of Concept Recovery in Pruning-Based

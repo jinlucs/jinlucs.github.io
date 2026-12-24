@@ -34,6 +34,7 @@ My group is especially interested in problems where theory, systems, and applica
 - I received the University of Georgia Student Career Success Influencer Award in 2024.
 
 ### Recent News
+- **Dec 2026:** Our paper [HomeTwin: Interaction-Aware Synthetic Data Generation for Multi-Resident Smart Homes](https://doi.org/10.1145/3798063.3837332) is now available in the **ACM Digital Library (UbiComp 2026 Companion proceedings)**.
 - **Dec 2026:** Three papers were accepted to the **ICLR 2027 main conference**: [Co-adaptive Rule Routing and Constraining for Structured Knowledge Retrieval](https://arxiv.org/abs/2610.14465); “ReCoverMem: Risk-Controlled Trust in Compressed Agent Memory”; and [BitNest: Bit-Nested Speculative Decoding for Memory-Efficient LLM Inference Acceleration](https://arxiv.org/abs/2610.02800).
 - **Dec 2026:** Our [TTCL 2026 paper](https://arxiv.org/abs/2606.04391) is eligible for **$400 in Lambda compute credits**, offered to every accepted paper. [Workshop announcement](https://ttcl-agents.github.io/#cfp)
 - **Oct 2026:** Our paper "Paraphrase-Induced Retrieval Instability: Systematic Measurement and the Limits of Inference-Time Mitigation" received a **Spotlight Paper Award** at the **UncertaiNLP 2026 workshop at EMNLP**. [Award announcement](https://uncertainlp.github.io/2026/accepted-papers)
