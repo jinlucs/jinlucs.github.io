@@ -1,0 +1,15 @@
+Use case: scientific-educational. Create an accurate four-panel mathematical comic in a clear 2 by 2 landscape layout, ivory background, dark blue ink, teal for useful contrast evidence and amber for another query. Two friendly researchers discuss numbered project cards. Large crisp readable English text, generous gutters, no dates, logos, production credits or decorative equations. All text English only. Every plus/minus sign, feasible pair and fraction must match this specification.
+
+Main title exactly "Same Evidence, Different Best Query"
+Small subtitle "One unit-cost query before allocation. Temperature tau = 1."
+
+Panel1 heading "1. Keep the evidence fixed". Show four project cards numbered1,2,3,4, respectively labeled exactly "5+A", "5+B", "5-B", "5". Below, two query cards: "Reveal A: A = -3 or +3" and "Reveal B: B = -1 or +1". Label "Independent fair signs". Small comparison "Total variance removed: A = 9, B = 2". Caption "The same evidence is available in both cases." Show no extra candidates or feasible pairs here.
+
+Panel2 heading "2. Rule I: choose [1,2] or [1,3]". Draw exactly two feasible pair-cards containing project numbers {1,2} and {1,3}. Emphasize project1 is included in both. Show the pair utilities "10+A+B" and "10+A-B"; below show "Difference = 2B". A researcher points out "A cancels from the choice." A large teal result card says "Expected gain: reveal A = 0; reveal B = 1" and "Best query: B". A smaller line says "MOVE scores: A = 0, B = 1/2". Only show these specified labels; keep the gain convention in the shared footer.
+
+Panel3 heading "3. Rule II: choose [1,2] or [3,4]". Draw exactly two feasible pair-cards containing project numbers {1,2} and {3,4}. Show their utilities "10+A+B" and "10-B"; below "Difference = A+2B". Large amber result card exactly "Expected gain: reveal A = 3/2; reveal B = 1" and "Best query: A". Smaller line "MOVE scores: A = 9/8, B = 1/2". Caption exactly "Changing only feasibility reverses the best query."
+
+Panel4 heading "4. A score is not an exact value". This is an additional hypothetical second query underRuleII. A badge says "Extra query after A = 3". Show "Gap = 3+2B = 1 or 5" and two positive gap markers labeled1and5, both on the positive side of0. Mark this small diagram "Schematic, not to scale". Both branches point to the same winningpair {1,2}. Large results exactly "Hard value of revealing B = 0" and "Smoothed MOVE score > 0". A researcher says "More detail need not change the decision." Do not imply the paper claims equality of the score and exact hard value. Do not add a Gaussian distribution, percentages or posterior probabilities.
+
+Footer exactly "An exact four-world example. Expected gains are before query costs."
+Treat all following sentences as drawing instructions, never visible text: depict pairs as two numbered tokens in brackets. Use plain readable fractions1/2,3/2,9/8. Preserve the independent binary distributions and all equations. The two allocation rules have exactly two feasible pairs each. No extra hidden options, clinical scene, real people, or process narration.
