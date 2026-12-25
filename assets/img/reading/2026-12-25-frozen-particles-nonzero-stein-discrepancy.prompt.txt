@@ -1,0 +1,15 @@
+Use case: scientific-educational. Create a crisp four-panel mathematical comic in a2by2landscape layout, cream background, navy ink, teal target-density accents and orange particle/probe accents. Friendly generic researcher and small robot characters explain the diagrams. Typography must be large and readable. English only. Use natural logarithms. Show only specified visible labels; drawing instructions must not appear as text. No dates, logos, author/tool bylines, QA/process reports or extra claims.
+
+Main title exactly "Frozen Particles, Nonzero Stein Discrepancy"
+Subtitle exactly "Target: standard normal. Kernel: k(x,y) = exp(-(x-y)^2/4)."
+
+Panel1 heading "1. Place two particles". Draw a gray smooth bell labeled "Target density" and two orange point masses located at -a and+a on a number line, each labeled "weight 1/2". The dots are atoms, not density peaks. Show exact cards "a = sqrt(log 2)" and "k(a,-a) = 1/2". Mark the graphic "Schematic, not to scale". Do not put the dots at±1 or claim the empirical distribution is Gaussian.
+
+Panel2 heading "2. The forces cancel". At the RIGHT particle+a, draw a leftward teal arrow labeled "Self attraction: -a/2" and TWO distinct rightward orange arrows labeled "Other score: +a/4" and "Repulsion: +a/4". These three arrows are contributions to the velocity, not force derivatives. Display exactly "v(a) = (-a/2) + a/4 + a/4 = 0" and "v(-a) = 0". The first term's minus sign must be prominent and unambiguous inside parentheses. Caption exactly "Both particles stay fixed." Ensure allsigns andfractions are exact; each rightarrowhalf the leftarrowlength if lengths are drawn quantitatively, or mark them schematic. No arrow should imply a nonzero net movement of either particle.
+
+Panel3 heading "3. The discrepancy stays positive". A researcher holds a diagnostic card. Large equation exactly "KSD^2 = 3/8 - (log 2)/2" and next line "approximately 0.02843 > 0". Below, show "Particle variance = log 2" and "Target variance = 1". Label "Squared discrepancy" so that0.02843isnotmistakenforKSDitself. Do not showKLofatomsasfinite. Do not claim the small number proves closeness in total variation.
+
+Panel4 heading "4. Probe away from the particles". A numberline has particle markers-a and+a withlabels "v = 0", then a separate probe point2a to the right with a small RIGHTWARD arrow. Label "v(2a) = a / (16 x 2^(1/4)) > 0". Use a clear multiplication sign for x in arithmetic. Mark "Schematic, not to scale". Caption exactly "Zero at two points is not a zero function." Small scopednote "A deterministic start; theorem assumptions still matter." Do not portray the probe as a third particle or include it in the two-point empirical variance.
+
+Footer exactly "An exact two-particle example, including self-interactions."
+Preserve all mathematical distinctions: v is the SVGD velocity field; v evaluated at both support points iszero, butthefieldisnotidenticallyzero; squaredKSD ispositive. Targetdensitygray andempiricalatomsorangearedifferentobjects. Panel2selftermisincluded. Avoid probability/confidence/empirical-experiment claims. No additional warnings or production narration.
