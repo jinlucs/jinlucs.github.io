@@ -1,0 +1,16 @@
+Use case: scientific-educational, illustration-story.
+Asset: four-panel mathematical comic for an English research reading note. Landscape 1536 by 1024, crisp high-contrast typesetting, clean editorial cartoon with a friendly scientist and small robot explaining matrix clipping on boards. Exactly four panels in a balanced 2 by 2 grid. Cream background, dark navy outlines, teal retained quantities, orange removed quantities. Make equations and fractions accurate and fully readable. All text English only. No logos, process bylines, invented formulas, or Chinese text. Draw actual two-by-two matrices using large brackets, each with exactly two rows and two columns.
+
+Main header exactly: "Same Row Maxima, Different Projections"
+Subtitle exactly: "Budget: sum of row maxima = 4. Cost: half the squared matrix distance."
+
+Panel 1 upper left. Header "1. Start with every entry". Show the scientist pointing to Y = [[4, 4], [3, 0]] as a proper 2 by 2 matrix. Under it exact text "Row maxima: (4, 3)" and "4 + 3 = 7 > 4". Draw three positive blocks/bars representing the two 4s and the 3, with a zero marker for the fourth entry. Preserve two equal 4 entries in row 1.
+
+Panel 2 upper right. Header "2. Try the maxima-only shortcut". Robot suggests caps (5/2, 3/2). Show X_short = [[5/2, 5/2], [3/2, 0]] as a proper 2 by 2 matrix. Text exactly "Cap sum = 4" and "Cost = 27/8". Small speech balloon exactly "Feasible, but not closest." Do not mark the shortcut as infeasible; its error is excess squared distance.
+
+Panel 3 lower left. Header "3. Equalize removed row mass". Show X_star = [[3, 3], [1, 0]] as a proper 2 by 2 matrix. Label "Caps: (3, 1)". Equations exactly "Row 1: (4 - 3) + (4 - 3) = 2" and "Row 2: (3 - 1) + 0 = 2". Underneath "Common multiplier = 2". Use arrows or orange cut-off pieces to show two removals of 1 from row1 and one removal of 2 from row2. Each row loses total mass2, not cap2. Retain entries3,3,1,0 visibly.
+
+Panel 4 lower right. Header "4. Compare exact costs". Large equations "Shortcut: 27/8" and "Exact projection: 3" and "Extra cost = 27/8 - 3 = 3/8". Scientist speech balloon exactly "Count every clipped entry." Small supporting text "Two entries move in row 1; one in row 2." Draw a balance or comparison showing 3 below27/8 without implying different norm feasibility. Both candidate cap sums are4. Label the two budget boxes exactly "Cap sum (shortcut): 4" and "Cap sum (exact): 4". Do not label these scalar sums as the cap vectors.
+
+Footer exactly: "Original 2-by-2 example. The matrix metric counts all entries."
+No extra equations, decimals, percent claims, panels or training experiment claims. No random decorative math. The important invariant is that cost includes three modified entries for the shortcut, and that row caps3and1 give two removed row masses2and2. Keep fractions as real fractions or unambiguous slash notation. Check every minus sign.
